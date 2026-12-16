@@ -1,0 +1,14 @@
+# Python packages used by the CapEndo-VLX notebooks
+# Install in a compatible Kaggle GPU runtime. PyTorch/CUDA is provided by Kaggle
+# and should not be replaced blindly with a generic pip install.
+ultralytics==8.4.226
+numpy
+pandas
+matplotlib
+seaborn
+opencv-python-headless
+Pillow
+scipy
+PyYAML
+ImageHash
+tqdm
